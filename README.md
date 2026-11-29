@@ -2,7 +2,7 @@
 
 Repositorio con los algoritmos (pseudocódigo) y los diagramas de flujo de la actividad de Lógica de Programación.
 
-**Estudiante:** [Tu nombre completo]
+**Estudiante:** Jonathan Xavier Benavides Armas
 **Asignatura:** Lógica de Programación
 **Herramienta:** PSeInt
 
